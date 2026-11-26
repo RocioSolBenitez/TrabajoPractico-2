@@ -1,36 +1,47 @@
-<!DOCTYPE html>
-<html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Queen | Sitio Web No Oficial</title>
-</head>
-<body>
-    
 <header>
-    <nav class="menu">
+    <div class="banner">
+        <h1>Queen</h1>
+        <p>Una de las bandas de rock británicas más influyentes de todos los tiempos.</p>
+    </div>
+
+    <nav class="menu" aria-label="Navegación principal">
         <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="biografia.html">Biografia</a></li>
-            <li><a href="inicios.html">Inicios</a></li>
-            <li><a href="discografia.html">Discografia</a></li>
-            <li><a href="videoclips.html">Videoclips</a></li>
-            <li><a href="colaboraciones.html">Colaboraciones</a></li>
-            <li><a href="conciertos.html">Conciertos</a></li>
+            <li><a href="index.html" aria-current="page">Inicio</a></li>
+            <li>
+                <span>Historia</span>
+                <ul>
+                    <li><a href="biografia.html">Biografía</a></li>
+                    <li><a href="inicios.html">Inicios</a></li>
+                </ul>
+            </li>
+            <li>
+                <span>Música</span>
+                <ul>
+                    <li><a href="discografia.html">Discografía</a></li>
+                    <li><a href="videoclips.html">Videoclips</a></li>
+                </ul>
+            </li>
+            <li>
+                <span>En vivo</span>
+                <ul>
+                    <li><a href="conciertos.html">Conciertos</a></li>
+                    <li><a href="colaboraciones.html">Colaboraciones</a></li>
+                </ul>
+            </li>
             <li><a href="contacto.html">Contacto</a></li>
             <li><a href="creditos.html">Créditos</a></li>
         </ul>
     </nav>
 </header>
-<main>
-    <section>
-     <h1>Queen</h1>
-        <p>Una de las bandas de rock británicas más influyentes de todos los tiempos.</p>
-    </section>
 
-    <section>
-        <h2>Presentación</h2>
-    <p>
+<main>
+    <article class="bloque">
+        
+            <img src="fto" alt= foto de la banda">
+        
+        <div class="bloque-texto">
+            <h2>Presentación</h2>
+             <p>
             Queen se formó en 1970 en Londres, tras la ruptura del grupo Smile, del que Brian May y Roger Taylor eran
             miembros junto con Tim Staffell. Con Freddie Mercury como vocalista y pianista, y la llegada de John Deacon
             como bajista, nació la formación que marcaría la historia del rock.
@@ -45,10 +56,43 @@
             presentaciones en vivo de la historia. Tras la muerte de Mercury en 1991, May y Taylor mantuvieron vivo el
             legado del grupo, que sigue siendo una referencia para nuevas generaciones.
         </p>
-</section>
- 
+        </div>
+    </article>
+
+    <article class="bloque bloque-invertido">
+        <figure>
+            <img src="fto" alt=" foto de los cuatro integrantes">
+        </figure>
+        <div class="bloque-texto">
+            <h2>Los integrantes</h2>
+            <ul>
+                <li><strong>Freddie Mercury:</strong> voz y piano.</li>
+                <li><strong>Brian May:</strong> guitarra y voz.</li>
+                <li><strong>Roger Taylor:</strong> batería y voz.</li>
+                <li><strong>John Deacon:</strong> bajo.</li>
+            </ul>
+            <a href="biografia.html">Conocer más sobre ellos</a>
+        </div>
+    </article>
+
+    <article class="bloque">
+        <figure>
+            <img src="fto" alt="">
+        </figure>
+        <div class="bloque-texto">
+            <h2>Explorá el sitio</h2>
+            <ul>
+                <li><a href="biografia.html">Historia:</a> quiénes son y cómo nació la banda.</li>
+                <li><a href="discografia.html">Música:</a> discos y videoclips.</li>
+                <li><a href="conciertos.html">En vivo:</a> conciertos y colaboraciones.</li>
+            </ul>
+        </div>
+    </article>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="galeria-grid">
+          
+        </div>
+    </section>
 </main>
-<footer>
-    <p>Queen | Sitio Web No Oficial</p>
-</footer>
-</html>
