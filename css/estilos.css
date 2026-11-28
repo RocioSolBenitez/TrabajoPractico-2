@@ -137,6 +137,7 @@ a:hover {
     width: 100%;
     margin: 0;
     border: 2px solid #303c5c;
+    overflow: hidden;
 }
 
 .imagen-presentacion {
@@ -512,14 +513,23 @@ a:hover {
 }
 
 .espacio-imagen {
+    width: 100%;
+    margin: 0;
+    border: 2px solid #303c5c;
     border-radius: 25px;
+    overflow: hidden;
+}
+.espacio-imagen img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
 }
 
 .imagen-integrante,
 .imagen-galeria {
     border-radius: 25px 25px 0 0;
 }
-
 .seccion-presentacion,
 .seccion-oscura,
 .seccion-galeria,
