@@ -494,3 +494,58 @@ a:hover {
     }
 
 }
+
+/* esquinas */
+
+.banner-principal,
+.banner-pagina {
+    border-radius: 35px 35px 0 0;
+}
+
+.menu-principal {
+    border-radius: 0 0 25px 25px;
+}
+
+.menu-principal .container {
+    border-radius: 35px;
+}
+
+.espacio-imagen {
+    border-radius: 25px;
+}
+
+.imagen-integrante,
+.imagen-galeria {
+    border-radius: 25px 25px 0 0;
+}
+
+.seccion-presentacion,
+.seccion-oscura,
+.seccion-galeria,
+.seccion-contenido {
+    border-radius: 30px;
+}
+
+.tarjeta-integrante,
+.tarjeta-galeria {
+    border-radius: 25px;
+}
+
+.lista-integrantes {
+    border-radius: 20px;
+}
+
+.boton-principal,
+.boton-secundario,
+.boton-filtro,
+.boton-anio {
+    border-radius: 40px;
+}
+
+.seccion-linea-tiempo {
+    border-radius: 30px;
+}
+
+.detalle-linea-tiempo {
+    border-radius: 25px;
+}
