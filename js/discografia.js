@@ -2,7 +2,7 @@ const albumes = [
     {
         nombre: "Queen",
         año: 1973,
-        imagen: "img/album1",
+        imagen: "img/album1.jpg",
         spotify: "https://open.spotify.com/album/28VpCXV4h5EgAAWGAnGu6x?si=yZTz8BcxSx6Dym1G6MFSdQ&utm_source=copy-link&sci=spotify%3Acard-config%3A5auW5lM0yL5dkafQKFuYc2"
     },
     {
