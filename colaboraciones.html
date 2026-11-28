@@ -3,44 +3,159 @@
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Colaboraciones | Queen Sitio Web No Oficial</title>
+        <title>Queen | Colaboraciones</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">  <!-- BOOTSTRAP -->
+
         <link rel="stylesheet" href="css/estilos.css">
     </head>
 
     <body>
-        <div class="contenedor">
+        <header>
+        <section class="banner-pagina">
+            <div class="container">
+            <p class="texto-destacado">En vivo</p>
+            <h1>Colaboraciones</h1>
+            <p class="texto-presentacion">
+                Encuentros musicales que dejaron huella en la historia de Queen
+            </p>
+        </div>
+        </section>
 
-            <header>
-                <h1>Colaboraciones de Queen</h1>
+<!--MENU DE NAVEGACIÓN-->
+        <nav class="navbar navbar-expand-lg navbar-dark menu-principal" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">QUEEN</a>
 
-                <nav>
-                    <ul>
-                        <li><a href="index.html">Inicio</a></li>
-                        <li><a href="biografia.html">Biografía</a></li>
-                        <li><a href="inicios.html">Inicios de Queen</a></li>
-                        <li><a href="discografia.html">Discografía</a></li>
-                        <li><a href="videoclips.html">Videoclips</a></li>
-                        <li><a href="colaboraciones.html">Colaboraciones</a></li>
-                        <li><a href="conciertos.html">Conciertos</a></li>
-                        <li><a href="contacto.html">Contacto</a></li>
-                        <li><a href="creditos.html">Integrantes</a></li>
-                    </ul>
-                </nav>
-            </header>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion" aria-controls="menuNavegacion"
+                aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Historia</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item active" href="biografia.html">Biografía</a></li>
+                            <li><a class="dropdown-item" href="inicios.html">Inicios</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Música</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="discografia.html">Discografía</a></li>
+                            <li><a class="dropdown-item" href="videoclips.html">Videoclips</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">En vivo</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="conciertos.html">Conciertos</a></li>
+                            <li><a class="dropdown-item" href="colaboraciones.html">Colaboraciones</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="creditos.html">Créditos</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
 
             <main>
+                <section class="seccion-contenido container">
 
-                <section>
-                    <h2></h2>
-                    <p></p>
-                </section>
+        <div class="encabezado-seccion">
+            <h2>Encuentros musicales</h2>
+            <p>
+                A lo largo de su trayectoria, Queen y sus integrantes
+                compartieron proyectos y escenarios con diferentes artistas.
+                Estas colaboraciones permitieron combinar estilos y crear
+                canciones e interpretaciones inolvidables.
+            </p>
+        </div>
 
-            </main>
+        <div class="row g-4">
 
-            <footer>
+            <div class="col-md-6 col-lg-4">
+                <article class="card tarjeta-galeria">
+                    <div class="contenido-tarjeta">
+                        <h3>Under Pressure</h3>
+                        <p><strong>Queen y David Bowie | 1981</strong></p>
+                        <p>
+                            Esta canción nació de un encuentro musical entre
+                            Queen y David Bowie en los estudios Mountain,
+                            en Suiza. Se destaca por la combinación de las
+                            voces de Freddie Mercury y Bowie, junto con
+                            su reconocible línea de bajo.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <article class="card tarjeta-galeria">
+                    <div class="contenido-tarjeta">
+                        <h3>Barcelona</h3>
+                        <p><strong>Freddie Mercury y Montserrat Caballé | 1988</strong></p>
+                        <p>
+                            Freddie Mercury trabajó junto a la soprano
+                            española Montserrat Caballé en un proyecto
+                            que combinó el rock con elementos de la ópera.
+                            El álbum Barcelona fue publicado en 1988.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+                <article class="card tarjeta-galeria">
+                    <div class="contenido-tarjeta">
+                        <h3>Somebody to Love</h3>
+                        <p><strong>Queen y George Michael | 1992</strong></p>
+                        <p>
+                            Durante el concierto homenaje a Freddie Mercury,
+                            George Michael interpretó junto a Queen
+                            esta canción. Su presentación fue uno de los
+                            momentos destacados del evento realizado
+                            en el estadio de Wembley.
+                        </p>
+                    </div>
+                </article>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+            <footer class="pie-pagina">
                 <p>Queen | Sitio Web No Oficial</p>
             </footer>
 
-        </div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
     </body>
 </html>
