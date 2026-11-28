@@ -1,84 +1,215 @@
-<header>
-    <div class="banner">
-        <h1>Queen</h1>
-        <p>Una de las bandas de rock británicas más influyentes de todos los tiempos.</p>
-    </div>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sitio web no oficial dedicado a Queen, su historia y su música">
+    <title>Queen | Inicio</title>
 
-    <nav class="menu" aria-label="Navegación principal">
-        <ul>
-            <li><a href="index.html" aria-current="page">Inicio</a></li>
-            <li>
-                <span>Historia</span>
-                <ul>
-                    <li><a href="biografia.html">Biografía</a></li>
-                    <li><a href="inicios.html">Inicios</a></li>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+ 
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+<header>
+    <section class="banner-principal">
+        <div class="container">
+            <p class="texto-destacado">Una historia que sigue sonando</p>
+            <h1>QUEEN</h1>
+            <p class="texto-presentacion">
+                Una de las bandas de rock más influyentes de todos los tiempos
+            </p>
+        </div>
+    </section>
+
+    <nav class="navbar navbar-expand-lg navbar-dark menu-principal" aria-label="Navegación principal">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">QUEEN</a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#menuNavegacion" aria-controls="menuNavegacion"
+                aria-expanded="false" aria-label="Abrir menú">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menuNavegacion">
+                <ul class="navbar-nav ms-auto">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html" aria-current="page">Inicio</a>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Historia</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="biografia.html">Biografía</a></li>
+                            <li><a class="dropdown-item" href="inicios.html">Inicios</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">Música</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="discografia.html">Discografía</a></li>
+                            <li><a class="dropdown-item" href="videoclips.html">Videoclips</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown" aria-expanded="false">En vivo</a>
+
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="conciertos.html">Conciertos</a></li>
+                            <li><a class="dropdown-item" href="colaboraciones.html">Colaboraciones</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contacto</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="creditos.html">Créditos</a>
+                    </li>
+
                 </ul>
-            </li>
-            <li>
-                <span>Música</span>
-                <ul>
-                    <li><a href="discografia.html">Discografía</a></li>
-                    <li><a href="videoclips.html">Videoclips</a></li>
-                </ul>
-            </li>
-            <li>
-                <span>En vivo</span>
-                <ul>
-                    <li><a href="conciertos.html">Conciertos</a></li>
-                    <li><a href="colaboraciones.html">Colaboraciones</a></li>
-                </ul>
-            </li>
-            <li><a href="contacto.html">Contacto</a></li>
-            <li><a href="creditos.html">Créditos</a></li>
-        </ul>
+            </div>
+        </div>
     </nav>
 </header>
 
 <main>
-    <article class="bloque">
-        
-            <img src="fto" alt= foto de la banda">
-        
-        <div class="bloque-texto">
-            <h2>Presentación</h2>
-             <p>
-            Queen se formó en 1970 en Londres, tras la ruptura del grupo Smile, del que Brian May y Roger Taylor eran
-            miembros junto con Tim Staffell. Con Freddie Mercury como vocalista y pianista, y la llegada de John Deacon
-            como bajista, nació la formación que marcaría la historia del rock.
-        </p>
-        <p>
-            Su estilo ecléctico combinaba rock, glam, pop y elementos de ópera, con la guitarra de May, las armonías
-            vocales en capas y la extraordinaria voz de Mercury. Cada integrante componía, lo que dio lugar a una
-            enorme variedad de estilos dentro de la misma banda.
-        </p>
-        <p>
-            Llenaron estadios en todo el mundo, y su actuación en el Live Aid de 1985 es considerada una de las mejores
-            presentaciones en vivo de la historia. Tras la muerte de Mercury en 1991, May y Taylor mantuvieron vivo el
-            legado del grupo, que sigue siendo una referencia para nuevas generaciones.
-        </p>
-        </div>
-    </article>
 
-    <article class="bloque bloque-invertido">
-        <figure>
-            <img src="fto" alt=" foto de los cuatro integrantes">
-        </figure>
-        <div class="bloque-texto">
-            <h2>Los integrantes</h2>
-            <ul>
+    <section class="container seccion-presentacion">
+        <div class="row align-items-center g-4">
+
+            <div class="col-lg-6">
+                <figure class="espacio-imagen imagen-presentacion">
+                    <!---imagen--->
+                </figure>
+            </div>
+
+            <div class="col-lg-6">
+                <p class="texto-destacado">Presentación</p>
+                <h2>Una banda, muchas identidades musicales</h2>
+
+                <p>
+                    Queen se formó en 1970 en Londres, tras la ruptura del grupo Smile,
+                    del que Brian May y Roger Taylor eran miembros junto con Tim Staffell.
+                    Con Freddie Mercury como vocalista y pianista, y la llegada de John Deacon
+                    como bajista, nació la formación que marcaría la historia del rock.
+                </p>
+
+                <p>
+                    Su estilo ecléctico combinaba rock, glam, pop y elementos de ópera,
+                    con la guitarra de May, las armonías vocales en capas y la extraordinaria
+                    voz de Mercury. Cada integrante componía, lo que dio lugar a una enorme
+                    variedad de estilos dentro de la misma banda.
+                </p>
+
+                <p>
+                    Llenaron estadios en todo el mundo, y su actuación en el Live Aid de 1985
+                    es considerada una de las mejores presentaciones en vivo de la historia.
+                    Tras la muerte de Mercury en 1991, May y Taylor mantuvieron vivo el legado
+                    del grupo, que sigue siendo una referencia para nuevas generaciones.
+                </p>
+
+                <a href="inicios.html" class="btn boton-principal">Conocer sus inicios</a>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="seccion-oscura">
+        <div class="container seccion-integrantes">
+            <div class="row align-items-center g-4">
+
+                <div class="col-lg-5">
+                    <p class="texto-destacado">Los integrantes</p>
+                    <h2>Cuatro músicos, una identidad única</h2>
+
+                    <p>
+                        La personalidad musical de Queen surgió del encuentro entre
+                        cuatro músicos con búsquedas e influencias diferentes.
+                    </p>
+
+                    <a href="biografia.html" class="btn boton-secundario">
+                        Conocer sus biografías
+                    </a>
+                </div>
+
+                <div class="col-lg-7">
+                    <figure class="espacio-imagen imagen-integrantes">
+                        <!---imagen--->
+                    </figure>
+                </div>
+
+            </div>
+
+            <ul class="lista-integrantes">
                 <li><strong>Freddie Mercury:</strong> voz y piano.</li>
                 <li><strong>Brian May:</strong> guitarra y voz.</li>
                 <li><strong>Roger Taylor:</strong> batería y voz.</li>
                 <li><strong>John Deacon:</strong> bajo.</li>
             </ul>
-            <a href="biografia.html">Conocer más sobre ellos</a>
-        </div>
-    </article>
-
-    <section id="galeria">
-        <h2>Galería</h2>
-        <div class="galeria-grid">
-          
         </div>
     </section>
+
+    <section class="container seccion-galeria" id="galeriaQueen">
+        <div class="encabezado-seccion">
+            <p class="texto-destacado">En imágenes</p>
+            <h2>Galería</h2>
+            <p>
+                Fotografías de distintas etapas y presentaciones de la banda.
+                Podés filtrar los elementos por categoría.
+            </p>
+        </div>
+
+        <div class="filtros-galeria" aria-label="Filtros de la galería">
+
+            <button class="btn boton-filtro activo" type="button"
+                data-filtro="todos" aria-pressed="true">
+                Todas
+            </button>
+
+            <button class="btn boton-filtro" type="button"
+                data-filtro="banda" aria-pressed="false">
+                La banda
+            </button>
+
+            <button class="btn boton-filtro" type="button"
+                data-filtro="escenario" aria-pressed="false">
+                En escenario
+            </button>
+
+            <button class="btn boton-filtro" type="button"
+                data-filtro="retratos" aria-pressed="false">
+                Retratos
+            </button>
+
+        </div>
+
+        <div class="row g-4" id="contenedorGaleria" aria-live="polite"></div>
+    </section>
+
 </main>
+
+<footer class="pie-pagina">
+    <div class="container text-center">
+        <p>Queen | Sitio web no oficial</p>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/galeria.js"></script>
+
+</body>
+</html>

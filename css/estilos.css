@@ -1,0 +1,551 @@
+
+/* colores inspirados en a night at the opera */
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f5ede7;
+    color: #303c5c;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-weight: bold;
+}
+
+h2 {
+    margin-bottom: 1.2rem;
+    font-size: 2.5rem;
+}
+
+p {
+    margin-bottom: 1rem;
+}
+
+a {
+    color: #526b8d;
+}
+
+a:hover {
+    color: #d66d72;
+}
+
+
+/* encabezados */
+
+.banner-principal,
+.banner-pagina {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 4rem 1.5rem;
+    text-align: center;
+    border-bottom: 2px solid #303c5c;
+}
+
+.banner-principal {
+    min-height: 28rem;
+    background-color: #e5a0a8;
+}
+
+.banner-pagina {
+    min-height: 20rem;
+    background-color: #91aac8;
+}
+
+.banner-principal h1 {
+    margin: 1rem 0;
+    color: #303c5c;
+    font-size: 6rem;
+    letter-spacing: 0.4rem;
+}
+
+.banner-pagina h1 {
+    margin: 1rem 0;
+    color: #303c5c;
+    font-size: 4rem;
+}
+
+.texto-destacado {
+    color: #d66d72;
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 0.2rem;
+    text-transform: uppercase;
+}
+
+.banner-principal .texto-destacado,
+.banner-pagina .texto-destacado {
+    color: #303c5c;
+}
+
+.texto-presentacion {
+    max-width: 40rem;
+    margin: 1rem auto;
+    font-size: 1.1rem;
+}
+
+
+/* menu de navegacion */
+
+.menu-principal {
+    background-color: #303c5c;
+}
+
+.menu-principal .navbar-brand {
+    color: #e6b85f;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.5rem;
+    font-style: italic;
+}
+
+.menu-principal .nav-link {
+    padding: 0.8rem;
+    color: #f5ede7;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.menu-principal .nav-link:hover,
+.menu-principal .nav-link.active {
+    color: #e6b85f;
+}
+
+.menu-principal .dropdown-menu {
+    background-color: #f5ede7;
+    border: 1px solid #303c5c;
+}
+
+.menu-principal .dropdown-item {
+    color: #303c5c;
+}
+
+.menu-principal .dropdown-item:hover,
+.menu-principal .dropdown-item.active {
+    background-color: #e5a0a8;
+    color: #303c5c;
+}
+
+
+/* espacios para imagenes */
+
+.espacio-imagen {
+    width: 100%;
+    margin: 0;
+    border: 2px solid #303c5c;
+}
+
+.imagen-presentacion {
+    min-height: 22rem;
+    background-color: #e5a0a8;
+}
+
+.imagen-integrantes {
+    min-height: 19rem;
+    background-color: #e6b85f;
+}
+
+.imagen-integrante {
+    min-height: 18rem;
+    background-color: #91aac8;
+    border: none;
+}
+
+.imagen-historia {
+    min-height: 19rem;
+    background-color: #789c91;
+}
+
+.imagen-inicios {
+    min-height: 17rem;
+    background-color: #e58a4f;
+}
+
+.imagen-galeria {
+    min-height: 14rem;
+    background-color: #e5a0a8;
+    border: none;
+}
+
+
+/* presentacion */
+
+.seccion-presentacion {
+    max-width: 100%;
+    padding: 5rem 3rem;
+    background-color: #f5ede7;
+}
+
+.seccion-presentacion h2 {
+    color: #303c5c;
+    font-size: 3rem;
+}
+
+.seccion-presentacion p {
+    text-align: left;
+}
+
+.boton-principal {
+    margin-top: 1rem;
+    padding: 0.8rem 1.8rem;
+    background-color: #d66d72;
+    color: #303c5c;
+    border: 1px solid #303c5c;
+    font-weight: bold;
+}
+
+.boton-principal:hover {
+    background-color: #e6b85f;
+    color: #303c5c;
+}
+
+
+/* integrantes */
+
+.seccion-oscura {
+    padding: 4rem 0;
+    background-color: #303c5c;
+    color: #f5ede7;
+}
+
+.seccion-integrantes h2 {
+    color: #e6b85f;
+}
+
+.seccion-integrantes p {
+    color: #f5ede7;
+}
+
+.boton-secundario {
+    margin-top: 1rem;
+    padding: 0.8rem 1.5rem;
+    color: #f5ede7;
+    border: 1px solid #e6b85f;
+}
+
+.boton-secundario:hover {
+    background-color: #e6b85f;
+    color: #303c5c;
+}
+
+.lista-integrantes {
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background-color: #789c91;
+    color: #303c5c;
+    list-style: none;
+    border: 1px solid #f5ede7;
+}
+
+.lista-integrantes li {
+    padding: 0.7rem 0;
+    border-bottom: 1px solid #303c5c;
+}
+
+.lista-integrantes li:last-child {
+    border-bottom: none;
+}
+
+
+/* contenido de las paginas */
+
+.seccion-contenido {
+    max-width: 75rem;
+    padding: 4rem 2rem;
+}
+
+.encabezado-seccion {
+    max-width: 48rem;
+    margin: 0 auto 3rem;
+    text-align: center;
+}
+
+.encabezado-seccion h2 {
+    color: #303c5c;
+    font-size: 2.8rem;
+}
+
+.encabezado-seccion p {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+/* tarjetas de biografia */
+
+.tarjeta-integrante,
+.tarjeta-galeria {
+    height: 100%;
+    overflow: hidden;
+    background-color: #fff9ed;
+    border: 1px solid #303c5c;
+}
+
+.contenido-tarjeta {
+    padding: 1.5rem;
+}
+
+.contenido-tarjeta h2,
+.contenido-tarjeta h3 {
+    color: #303c5c;
+}
+
+.contenido-tarjeta h2 {
+    font-size: 2rem;
+}
+
+
+/* secciones de texto */
+
+.seccion-texto {
+    margin-top: 5rem;
+}
+
+.seccion-texto h2 {
+    color: #303c5c;
+}
+
+.seccion-texto p {
+    text-align: left;
+}
+
+
+/* galeria */
+
+.seccion-galeria {
+    padding-top: 5rem;
+    padding-bottom: 5rem;
+    background-color: #e6b85f;
+}
+
+.filtros-galeria {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 2rem;
+}
+
+.boton-filtro {
+    margin: 0.3rem;
+    padding: 0.7rem 1.5rem;
+    background-color: #f5ede7;
+    color: #303c5c;
+    border: 1px solid #303c5c;
+    font-weight: bold;
+}
+
+.boton-filtro:hover,
+.boton-filtro.activo {
+    background-color: #d66d72;
+    color: #303c5c;
+}
+
+.tarjeta-galeria {
+    background-color: #f5ede7;
+}
+
+.tarjeta-galeria h3 {
+    font-size: 1.8rem;
+}
+
+.tarjeta-galeria p {
+    margin-bottom: 0;
+}
+
+
+/* linea de tiempo */
+
+.seccion-linea-tiempo {
+    margin-top: 5rem;
+    padding: 3rem 2rem;
+    background-color: #91aac8;
+    border: 2px solid #303c5c;
+}
+
+.seccion-linea-tiempo h2,
+.seccion-linea-tiempo h3 {
+    color: #303c5c;
+}
+
+.botones-linea-tiempo {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin: 2rem 0;
+}
+
+.boton-anio {
+    min-width: 6rem;
+    margin: 0.5rem;
+    padding: 0.8rem 1.5rem;
+    background-color: #f5ede7;
+    color: #303c5c;
+    border: 1px solid #303c5c;
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+.boton-anio:hover,
+.boton-anio.activo {
+    background-color: #e58a4f;
+    color: #303c5c;
+}
+
+.detalle-linea-tiempo {
+    max-width: 45rem;
+    min-height: 9rem;
+    margin: 0 auto;
+    padding: 1.5rem;
+    background-color: #f5ede7;
+    border: 1px solid #303c5c;
+    text-align: center;
+}
+
+
+/* pie de pagina */
+
+.pie-pagina {
+    padding: 2rem 1rem;
+    background-color: #303c5c;
+    color: #f5ede7;
+    text-align: center;
+    border-top: 3px solid #e58a4f;
+}
+
+.pie-pagina p {
+    margin: 0.4rem 0;
+}
+
+
+/* adaptacion a celulares */
+
+@media (max-width: 768px) {
+
+    .banner-principal {
+        min-height: 20rem;
+    }
+
+    .banner-principal h1 {
+        font-size: 4rem;
+        letter-spacing: 0.2rem;
+    }
+
+    .banner-pagina {
+        min-height: 15rem;
+    }
+
+    .banner-pagina h1 {
+        font-size: 3rem;
+    }
+
+    .seccion-presentacion {
+        padding: 3rem 1.5rem;
+    }
+
+    .seccion-presentacion h2 {
+        font-size: 2.3rem;
+    }
+
+    .seccion-contenido {
+        padding: 3rem 1.2rem;
+    }
+
+    .seccion-galeria {
+        padding: 3rem 1.2rem;
+    }
+
+    .seccion-linea-tiempo {
+        padding: 2rem 1rem;
+    }
+
+    .imagen-presentacion,
+    .imagen-integrantes,
+    .imagen-integrante,
+    .imagen-historia,
+    .imagen-inicios {
+        min-height: 14rem;
+    }
+
+    .imagen-galeria {
+        min-height: 12rem;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .banner-principal h1 {
+        font-size: 3.2rem;
+    }
+
+    .banner-pagina h1 {
+        font-size: 2.7rem;
+    }
+
+    .encabezado-seccion h2 {
+        font-size: 2.2rem;
+    }
+
+    .boton-filtro {
+        padding: 0.6rem 1rem;
+        font-size: 0.85rem;
+    }
+
+}
+
+/* esquinas */
+
+.banner-principal,
+.banner-pagina {
+    border-radius: 35px 35px 0 0;
+}
+
+.menu-principal {
+    border-radius: 0 0 25px 25px;
+}
+
+.menu-principal .container {
+    border-radius: 35px;
+}
+
+.espacio-imagen {
+    border-radius: 25px;
+}
+
+.imagen-integrante,
+.imagen-galeria {
+    border-radius: 25px 25px 0 0;
+}
+
+.seccion-presentacion,
+.seccion-oscura,
+.seccion-galeria,
+.seccion-contenido {
+    border-radius: 30px;
+}
+
+.tarjeta-integrante,
+.tarjeta-galeria {
+    border-radius: 25px;
+}
+
+.lista-integrantes {
+    border-radius: 20px;
+}
+
+.boton-principal,
+.boton-secundario,
+.boton-filtro,
+.boton-anio {
+    border-radius: 40px;
+}
+
+.seccion-linea-tiempo {
+    border-radius: 30px;
+}
+
+.detalle-linea-tiempo {
+    border-radius: 25px;
+}
