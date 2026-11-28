@@ -550,3 +550,50 @@ a:hover {
 .detalle-linea-tiempo {
     border-radius: 25px;
 }
+
+
+/* FORMULARIO DE CONTACTO */
+
+#formulario-contacto {
+    background-color: #ffffff;
+    border: 1px solid #d8c9c2;
+    border-radius: 12px;
+    padding: 2rem;
+}
+
+#formulario-contacto label {
+    color: #303c5c;
+    font-weight: bold;
+}
+
+#formulario-contacto input,
+#formulario-contacto select,
+#formulario-contacto textarea {
+    border: 1px solid #b9a9a2;
+    border-radius: 6px;
+    padding: 0.7rem;
+}
+
+#formulario-contacto input:focus,
+#formulario-contacto select:focus,
+#formulario-contacto textarea:focus {
+    border-color: #526b8d;
+    box-shadow: 0 0 0 0.2rem rgba(82, 107, 141, 0.2);
+}
+
+#formulario-contacto button {
+    background-color: #526b8d;
+    border: none;
+    padding: 0.7rem;
+    font-weight: bold;
+}
+
+#formulario-contacto button:hover {
+    background-color: #d66d72;
+}
+
+#respuesta {
+    color: #303c5c;
+    font-weight: bold;
+    text-align: center;
+}
