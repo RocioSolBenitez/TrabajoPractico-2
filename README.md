@@ -82,3 +82,37 @@ El proyecto se dividió en distintas páginas HTML según cada sección y se sep
 - 
  
 -
+## Pruebas realizadas
+
+- Navegación: se revisó el menú y los enlaces entre páginas para comprobar que todas las secciones abrieran correctamente
+
+- Formulario de contacto: se probaron envíos con campos obligatorios vacíos, correos inválidos y textos cortos o largos para verificar que se mostraran los errores correspondientes
+
+- Galería y discografía: se probaron los filtros por categoría (banda, escenario y retratos), la visualización del año de las fotos, el recorrido de los 15 álbumes, los enlaces a Spotify y el desplazamiento horizontal con botones
+
+- Funcionalidades adicionales:
+
+## Revisión en diferentes tamaños de pantalla
+
+- Se probó el sitio en computadoras, y celulares para verificar la adaptación del diseño y el comportamiento de las secciones, agrandando y achicando el tamaño de la ventana
+
+ ## Problemas detectados y correcciones realizadas 
+
+[fallos encontrados durante las pruebas y qué se modificó para corregirlos]
+
+## Mejoras implementadas a partir de las pruebas
+[Anotar los cambios concretos que incorporaron después de probar]
+
+## Mejoras para implementar a futuro
+
+- Optimizar el peso y formato de las imágenes en img/ para mejorar los tiempos de carga
+
+- Mejorar la accesibilidad (textos alternativos en imágenes, contraste y navegación)
+
+- Sumar nuevas funcionalidades interactivas en las secciones del sitio
+
+## Declaración crítica del uso de Inteligencia Artificial
+
+**Durante el desarrollo del trabajo práctico se utilizaron herramientas de Inteligencia Artificial tales como Claude, Gemini y ChatGPT para:**
+
+- 
