@@ -4,8 +4,8 @@ Artes Multimediales - Universidad Nacional de las Artes
 
 ## Integrantes
 
-- Celeste Barros; 
-- Rocio Benitez; 
+- Celeste Barros
+- Rocio Benitez 
 - Desireé Figueroa Quevedo
 
 ## Descripción del proyecto - Queen - Sitio web no oficial
@@ -61,3 +61,24 @@ El proyecto está organizado de la siguiente manera:
 - `img/`: imágenes utilizadas en las páginas.
 
 
+## Desarollo tecnico 
+
+El proyecto se dividió en distintas páginas HTML según cada sección y se separaron los archivos en css/, js/ e img/ para mantener ordenado el código y los recursos.
+
+**Las funcionalidades principales implementadas son:**
+
+- Menú de navegación para recorrer las diferentes páginas y diseño adaptable a computadoras, tablets y celulares 
+
+- Galería interactiva con 24 fotografías de Queen en tres categorías (banda, escenario y retratos), con filtrado por categoría, visualización del año de cada fotografía y desplazamiento horizontal mediante botones
+
+- Línea de tiempo interactiva de la discografía con 15 álbumes ordenados cronológicamente, mostrando portada, nombre y año de publicación, acceso directo a Spotify y botones de desplazamiento horizontal
+
+- Formulario de contacto con validación en JavaScript de campos obligatorios, formato de correo electrónico y extensión de los textos, mostrando errores cuando corresponde
+
+## Dificultades técnicas y soluciones adoptadas
+
+- Ajuste del desplazamiento horizontal mediante botones y del comportamiento visual en distintos tamaños de pantalla: las imagenes no se mostraban de manera optima cuando se trasladaban a pantallas mas pequeñas, lo cual fue solucionado adaptando el css
+
+- 
+ 
+-
