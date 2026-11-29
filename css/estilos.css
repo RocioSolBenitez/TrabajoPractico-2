@@ -592,14 +592,14 @@ a:hover {
 }
 
 #formulario-contacto button {
-    background-color: #526b8d;
+    background-color: #2f3c5c;
     border: none;
     padding: 0.7rem;
     font-weight: bold;
 }
 
 #formulario-contacto button:hover {
-    background-color: #d66d72;
+    background-color: #d66e72;
 }
 
 #respuesta {
