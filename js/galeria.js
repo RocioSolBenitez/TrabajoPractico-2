@@ -231,7 +231,7 @@ const mostrarGaleriaPorBoton = (categoriaElegida) => {
            
             // agrega la imagen y el anio dentro de la tarjeta
            
-            tarjeta.append(img, anio);\
+            tarjeta.append(img, anio);
            
             // agrega la tarjeta a la fila horizontal de la galeria
            
