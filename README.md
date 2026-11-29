@@ -36,8 +36,9 @@ Para desarrollar el sitio utilizamos:
 
 - HTML5 para la estructura y organización del contenido.
 - CSS para los estilos y el diseño visual.
-- Bootstrap 5 para facilitar la adaptación del sitio a diferentes tamaños de pantalla y algunos componentes de navegación.
+- Utilizamos Bootstrap 5 como CSS Framework para facilitar el diseño responsive y  especialmente la barra de navegación y los menús desplegables. También complementamos Bootstrap con una hoja de estilos CSS propia para personalizar la apariencia visual del sitio
 - JavaScript para agregar interactividad.
+- Librería JavaScript: utilizamos JavaScript nativo para desarrollar las funcionalidades propias del sitio. También incorporamos el JavaScript Bundle de Bootstrap 5 para permitir el funcionamiento de componentes interactivos, como los menús desplegables.
 
 ## Funcionalidades
 
@@ -75,13 +76,17 @@ El proyecto se dividió en distintas páginas HTML según cada sección y se sep
 
 - Formulario de contacto con validación en JavaScript de campos obligatorios, formato de correo electrónico y extensión de los textos, mostrando errores cuando corresponde
 
+- Organización del código: Para la galería y la discografía utilizamos arreglos de objetos en JavaScript para almacenar la información de las fotografías y los álbumes. Esto permitió generar las tarjetas dinámicamente mediante ciclos, evitando repetir manualmente la estructura HTML de cada elemento. Además, separamos las funcionalidades en archivos JavaScript independientes: `galeria.js`, `discografia.js` y `contacto.js`, para mantener el código organizado y facilitar su modificación.
+
 ## Dificultades técnicas y soluciones adoptadas
 
 - Ajuste del desplazamiento horizontal mediante botones y del comportamiento visual en distintos tamaños de pantalla: las imagenes no se mostraban de manera optima cuando se trasladaban a pantallas mas pequeñas, lo cual fue solucionado adaptando el css
 
-- 
+- Organización de la galería y la discografía: debido a la cantidad de elementos que debían mostrarse, se decidió utilizar arreglos de objetos en JavaScript para almacenar la información y generar las tarjetas dinámicamente, evitando repetir código HTML.
+
+- Adaptación responsive: se incorporaron reglas CSS mediante media queries para modificar la distribución y el tamaño de los elementos según las dimensiones de la pantalla.
  
--
+
 ## Pruebas realizadas
 
 - Navegación: se revisó el menú y los enlaces entre páginas para comprobar que todas las secciones abrieran correctamente
@@ -96,12 +101,12 @@ El proyecto se dividió en distintas páginas HTML según cada sección y se sep
 
 - Se probó el sitio en computadoras, y celulares para verificar la adaptación del diseño y el comportamiento de las secciones, agrandando y achicando el tamaño de la ventana
 
- ## Problemas detectados y correcciones realizadas 
-
-[fallos encontrados durante las pruebas y qué se modificó para corregirlos]
-
 ## Mejoras implementadas a partir de las pruebas
-[Anotar los cambios concretos que incorporaron después de probar]
+
+- Ajustes en los tamaños y la distribución de las imágenes para mejorar su visualización.
+- Modificaciones en los estilos responsive para adaptar el sitio a diferentes resoluciones.
+- Ajustes en el desplazamiento horizontal de la galería y la discografía.
+- Revisión del funcionamiento de los enlaces y los componentes de navegación.
 
 ## Mejoras para implementar a futuro
 
@@ -112,7 +117,14 @@ El proyecto se dividió en distintas páginas HTML según cada sección y se sep
 - Sumar nuevas funcionalidades interactivas en las secciones del sitio
 
 ## Declaración crítica del uso de Inteligencia Artificial
+-Los aportes obtenidos fueron revisados y adaptados según las necesidades del sitio antes de incorporarlos. Algunas respuestas requirieron modificaciones porque no siempre se ajustaban a la estructura del proyecto o no funcionaban como se esperaba.- 
 
 **Durante el desarrollo del trabajo práctico se utilizaron herramientas de Inteligencia Artificial tales como Claude, Gemini y ChatGPT para:**
 
-- 
+- **Resolución de errores:** consultar posibles soluciones a problemas relacionados con los estilos relacionados a la adaptación responsive y el funcionamiento de JavaScript.
+- **Revisión del código:** recibir sugerencias para mejorar la organización y el funcionamiento de algunas partes del proyecto, sucedio que, por ejemplo, en el codigo habia etiquetas semanticas sin cerrar.
+- **Detectar y localizar errores facilmente**: en repetidas ocaciones se han borrado lineas de codigo dejando accidentalmente corchetes sin cerrar que hacian que el codigo deje de funcionar.
+
+
+Verificamos las soluciones en el navegador y realizó los ajustes necesarios. Las herramientas de Inteligencia Artificial fueron utilizadas como apoyo y no reemplazaron la revisión ni las decisiones técnicas de los integrantes.
+
