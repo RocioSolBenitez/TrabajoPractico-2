@@ -865,6 +865,53 @@ a:hover {
 
 }
 
+/* ==========================================
+   VIDEOCLIPS
+========================================== */
+
+.video-videoclip {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+.reproductor-video {
+    width: 75%;
+    max-width: 750px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.reproductor-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+
+
+/* ==========================================
+   ADAPTACION A CELULARES videoclps
+========================================== */
+
+@media (max-width: 768px) {
+
+    .reproductor-video {
+        width: 90%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .reproductor-video {
+        width: 100%;
+    }
+
+}
+
 
 /* TARJETAS DE GALERIA - DOS POR FILA */
 #lineadetiempo.galeria-de-a-dos {
