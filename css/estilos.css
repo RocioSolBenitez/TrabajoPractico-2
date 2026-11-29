@@ -893,3 +893,42 @@ a:hover {
     line-height: 1.4;
 }
 
+
+/* VIDEOS DE YOUTUBE */
+
+.video-videoclip {
+    margin-top: 30px;
+}
+
+.video-videoclip h3 {
+    text-align: center;
+    color: #d9a6ff;
+    margin-bottom: 20px;
+}
+
+.reproductor-video {
+    width: 75%;
+    max-width: 750px;
+    aspect-ratio: 16 / 9;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 14px;
+    border: 2px solid #573675;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}
+
+.reproductor-video iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* adaptacion */
+
+@media (max-width: 768px) {
+
+    .reproductor-video {
+        width: 100%;
+    }
+
+}
