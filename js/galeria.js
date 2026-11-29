@@ -150,72 +150,118 @@ const elementosGaleria = [
         alt: "Composicion en blanco y negro con franjas del rostro de los cuatro integrantes"
     }
 ];
+// busca en el html el elemento donde se van a colocar las imagenes
 const contenedorGaleria = document.querySelector("#contenedorGaleria");
+// busca todos los botones que sirven para filtrar las imagenes
 const botonesFiltro = document.querySelectorAll(".boton-filtro");
 
-// ARMA LA GALERIA CON IMAGEN GRANDE Y ANIO DE A DOS TARJETAS POR FILA
+// funcion que crea y muestra las imagenes segun la categoria seleccionada
 const mostrarGaleriaPorBoton = (categoriaElegida) => {
+     // comprueba que exista el contenedor de la galeria
+    // si no existe, termina la funcion para evitar errores
     if (!contenedorGaleria) {
         return;
     }
 
-    // BOTONES CIRCULARES IZQUIERDA Y DERECHA
+   
+
+    // crea el boton para desplazarse hacia las imagenes anteriores
+    
     const btnAnterior = document.createElement("button");
     btnAnterior.type = "button";
     btnAnterior.classList.add("boton-desplazamiento");
-    btnAnterior.innerText = "<";
+    btnAnterior.innerText = "〈";
+
+    // crea el boton para desplazarse hacia las imagenes siguientes
 
     const btnSiguiente = document.createElement("button");
     btnSiguiente.type = "button";
     btnSiguiente.classList.add("boton-desplazamiento");
-    btnSiguiente.innerText = ">";
+    btnSiguiente.innerText = "〉";
+
+    // crea un contenedor para agrupar los dos botones
 
     const barraBotones = document.createElement("div");
     barraBotones.classList.add("controles-discografia");
+     
+    // agrega los botones dentro de la barra
+
     barraBotones.append(btnAnterior, btnSiguiente);
 
-    // FILA HORIZONTAL SIN BARRA
+    // crea el contenedor que rodea la fila de imagenes
     const cajaOscura = document.createElement("div");
     cajaOscura.classList.add("contenedor-lineatiempo");
 
+    // crea la fila horizontal donde se van a colocar las tarjetas
+   
     const filaHorizontal = document.createElement("div");
     filaHorizontal.id = "lineadetiempo";
     filaHorizontal.classList.add("galeria-de-a-dos");
-
+   
+    // recorre todos los elementos guardados en el arreglo
+   
     for (let i = 0; i < elementosGaleria.length; i++) {
-        const item = elementosGaleria[i];
+         
+        // guarda el elemento actual para poder acceder a sus datos
+        
+         const item = elementosGaleria[i];
+        
+        // comprueba si la imagen pertenece a la categoria seleccionada
+        // si se eligio todos, muestra todas las imagenes sin filtrar
+       
         const coincide = categoriaElegida === "todos" || item.categoria === categoriaElegida;
-
+ 
+        // si la imagen coincide con el filtro, crea su tarjeta
+       
         if (coincide) {
             const tarjeta = document.createElement("article");
             tarjeta.classList.add("album", "tarjeta-grande", "tarjeta-solo-foto");
 
             // CREA LA ETIQUETA IMG CON SU RUTA Y TEXTO ALTERNATIVO
+           
             const img = document.createElement("img");
             img.src = item.src;
             img.alt = item.alt;
-
+           
+            // crea un parrafo para mostrar el anio de la fotografia
+           
             const anio = document.createElement("p");
             anio.classList.add("año");
             anio.innerText = item.anio;
-
-            tarjeta.append(img, anio);
+           
+            // agrega la imagen y el anio dentro de la tarjeta
+           
+            tarjeta.append(img, anio);\
+           
+            // agrega la tarjeta a la fila horizontal de la galeria
+           
             filaHorizontal.append(tarjeta);
         }
     }
 
+    // coloca la fila de imagenes dentro de su contenedor
     cajaOscura.append(filaHorizontal);
+     // reemplaza el contenido anterior de la galeria por los nuevos botones y tarjeta
     contenedorGaleria.replaceChildren(barraBotones, cajaOscura);
 
     // DESPLAZAMIENTO LADO A LADO DE A DOS TARJETAS
+
+    // agrega una accion al boton anterior cuando se hace clic
+
     btnAnterior.addEventListener("click", () => {
+        // desplaza la galeria hacia la izquierda
+        // clientWidth indica el ancho visible de la fila
+        // behavior smooth hace que el movimiento sea gradual
         filaHorizontal.scrollBy({
             left: -filaHorizontal.clientWidth,
             behavior: "smooth"
         });
     });
-
+// agrega una accion al boton siguiente cuando se hace clic
     btnSiguiente.addEventListener("click", () => {
+
+        // desplaza la galeria hacia la derecha
+        // utiliza el ancho visible de la fila como distancia
         filaHorizontal.scrollBy({
             left: filaHorizontal.clientWidth,
             behavior: "smooth"
@@ -223,22 +269,31 @@ const mostrarGaleriaPorBoton = (categoriaElegida) => {
     });
 };
 
-// CONECTA LOS BOTONES DE FILTRO E INICIA CON TODAS
+// comprueba que existan el contenedor y los botones de filtro antes de iniciar
 if (contenedorGaleria && botonesFiltro.length > 0) {
+        // muestra todas las imagenes al cargar la pagina por primera vez
     mostrarGaleriaPorBoton("todos");
 
+
     botonesFiltro.forEach((boton) => {
+        // espera a que el usuario haga clic en uno de los botones
         boton.addEventListener("click", (e) => {
+
+            // obtiene el valor de data-filtro del boton seleccionado
             const filtro = e.currentTarget.getAttribute("data-filtro");
+
+            // recorre todos los botones para quitarles el estado activo
 
             botonesFiltro.forEach((btn) => {
                 btn.classList.remove("activo");
+                  // indica que estos botones no estan seleccionados
                 btn.setAttribute("aria-pressed", "false");
             });
-
+ // marca como activo el boton que el usuario selecciono
             e.currentTarget.classList.add("activo");
+               // indica que el boton seleccionado esta presionado
             e.currentTarget.setAttribute("aria-pressed", "true");
-
+ // vuelve a mostrar la galeria aplicando la categoria elegida
             mostrarGaleriaPorBoton(filtro);
         });
     });
