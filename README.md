@@ -128,3 +128,9 @@ El proyecto se dividió en distintas páginas HTML según cada sección y se sep
 
 Verificamos las soluciones en el navegador y realizó los ajustes necesarios. Las herramientas de Inteligencia Artificial fueron utilizadas como apoyo y no reemplazaron la revisión ni las decisiones técnicas de los integrantes.
 
+Tambien se usaron estas herramientas como apoyo en la búsqueda de información. Sin embargo, no todas las respuestas obtenidas fueron incorporadas, ya que fue necesario descartar algunas opciones por presentar información incorrecta o inventada.
+
+Por ejemplo, al solicitar citas textuales de los integrantes de Queen, la herramienta proporcionó frases atribuidas a ellos que no eran verificables, que no correspondían a citas textuales o que directamente parecían haber sido inventadas. Por este motivo, se decidió no utilizar dichas respuestas y recurrir a otras fuentes para corroborar la información.
+
+El uso de la inteligencia artificial estuvo sujeto a un criterio de selección, revisión y verificación, priorizando la precisión y la confiabilidad de los contenidos utilizados en el trabajo.
+
