@@ -135,3 +135,4 @@ siguienteAlbum.addEventListener("click", function () {
     });
 
 });
+
