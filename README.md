@@ -134,3 +134,4 @@ Por ejemplo, al solicitar citas textuales de los integrantes de Queen, la herram
 
 El uso de la inteligencia artificial estuvo sujeto a un criterio de selección, revisión y verificación, priorizando la precisión y la confiabilidad de los contenidos utilizados en el trabajo.
 
+También recurrimos a estas herramientas para organizar el trabajo practico. Esto nos ayudo a ordenar las actividades y tener una mejor idea de cómo avanzar con el proyecto.
